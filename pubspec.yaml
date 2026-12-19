@@ -1,0 +1,27 @@
+name: plotweaver
+description: >-
+  Official Dart and Flutter SDK for PlotWeaver: text to speech, voice cloning, speech to text,
+  live transcription and translation in Yorùbá, Hausa, Igbo, Nigerian Pidgin, Nigerian English
+  and more African languages.
+version: 0.1.0
+homepage: https://www.plotweaver.app
+repository: https://github.com/PlotweaverAI/plotweaver-flutter
+issue_tracker: https://github.com/PlotweaverAI/plotweaver-flutter/issues
+documentation: https://github.com/PlotweaverAI/plotweaver-flutter/blob/main/reference.md
+topics:
+  - text-to-speech
+  - speech-to-text
+  - translation
+  - voice
+  - africa
+
+environment:
+  sdk: ^3.4.0
+
+dependencies:
+  http: ^1.2.0
+  web_socket_channel: ^3.0.0
+
+dev_dependencies:
+  lints: ^5.0.0
+  test: ^1.25.0
