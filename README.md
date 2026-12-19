@@ -10,6 +10,8 @@ The official Dart and Flutter library for the [PlotWeaver](https://www.plotweave
 
 Text to speech, voice cloning, speech to text (files and live), and translation in Yorùbá, Hausa, Igbo, Nigerian Pidgin, Nigerian English and many more African languages. Works in Flutter apps on Android, iOS, web, desktop, and in server-side Dart.
 
+Full guide and reference: **[www.plotweaver.app/docs/sdks/flutter](https://www.plotweaver.app/docs/sdks/flutter)**
+
 ## Install
 
 ```bash
